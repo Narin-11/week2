@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Personal Info Page</title>
+
+<!-- Link to your CSS file named FP_style.css -->
+<link rel="stylesheet" href="FP_style.css">
+
+</head>
+<body>
+
+<header>
+    <h1>Welcome to My Personal Info Page</h1>
+    <nav>
+        <a href="#form">Form</a>
+        <a href="#table">Table</a>
+        <a href="#photo">Photo</a>
+    </nav>
+</header>
+
+<section id="form">
+    <h2>Fill Your Details</h2>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your full-name "><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        <label for="gender">Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male"> Male
+        <input type="radio" id="female" name="gender" value="female"> Female<br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</section>
+
+<section id="table">
+    <h2>Personal Information Table</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>contect</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Hean Soknarin</td>
+                <td>hean.soknarin25@kit.edu.kh</td>
+                <td>070759830</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="photo">
+    <h2>My Favorite Picture</h2>
+    <figure>
+        <img src="cat cry.jpg" alt="Sample Image">
+        <figcaption>Meow Meow!</figcaption>
+    </figure>
+</section>
+
+<footer>
+    <p>© 2025 Personal Info Page. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
